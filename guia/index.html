@@ -100,7 +100,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 <nav><div class="wrap">
@@ -117,7 +117,8 @@
 <div class="cta"><a class="btn" href="../app/">Abrir demonstração</a><a class="btn ghost" href="#comecar">Como começar</a></div><p class="sub" style="margin-top:14px">O painel público usa respostas de exemplo. Uma conversa com seu assistente roda pela ponte instalada no computador.</p></div>
 <figure><img src="assets/banner.jpg" alt="Painel de Voz"></figure></div></header>
 <main>
-<section id="resumo" class="resumo"><div class="wrap"><h2>Em resumo</h2><p>O Painel de Voz é uma interface para quem usa ou quer montar um assistente pessoal como o Intelecto. Ele reúne microfone, texto que você pode corrigir, conversa e um núcleo holográfico que mostra o estado do assistente. Na demonstração, você ouve um briefing, um resumo falado com dados fictícios. Para conversar com seu próprio assistente, instale a ponte local, o programa que liga o painel ao assistente no seu computador. A ideia veio do Mark-LVII, de FatihMakes.</p>
+<section id="resumo" class="resumo"><div class="wrap"><p class="kicker chip">Para que serve este kit</p>
+  <h2>Em resumo</h2><p>O Painel de Voz é uma interface para quem usa ou quer montar um assistente pessoal como o Intelecto. Ele reúne microfone, texto que você pode corrigir, conversa e um núcleo holográfico que mostra o estado do assistente. Na demonstração, você ouve um briefing, um resumo falado com dados fictícios. Para conversar com seu próprio assistente, instale a ponte local, o programa que liga o painel ao assistente no seu computador. A ideia veio do Mark-LVII, de FatihMakes.</p>
 <figure style="margin:26px 0 0;border:1px solid var(--line);border-radius:16px;overflow:hidden"><img src="assets/banner-grade.jpg" alt="Painel de Voz · O que você ganha" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
 <section id="explicado"><div class="wrap"><h2>O que você ganha</h2><div class="grid g3"><div class="card"><h3>Fale e revise</h3><p>Confira o que o microfone entendeu e corrija nomes ou horários antes de enviar.</p></div><div class="card"><h3>Acompanhe a resposta</h3><p>O holograma muda de ritmo enquanto o painel grava, processa ou fala. A conversa guarda as respostas da aba aberta.</p></div><div class="card"><h3>Conecte seu assistente</h3><p>Use o Intelecto v2 ou conecte outro agente por uma ponte. O painel funciona com o motor que você escolher e adaptar.</p></div></div></div></section>
@@ -127,6 +128,55 @@
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
 <!-- VIDEOS:FIM -->
 <section id="como"><div class="wrap"><h2>Como funciona</h2><p class="sub">Imagine um interfone com visor. O microfone recebe sua pergunta, o visor mostra o que foi dito e uma ponte encaminha seu pedido ao assistente instalado no computador. Na página pública, você vê o painel e ouve um briefing de exemplo.</p></div></section>
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker chip">Quanto custa</p>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O painel, o guia e a demonstração são gratuitos. No seu computador, a transcrição, a voz e a conversa pelo Ollama rodam sem cobrança por uso. Você só gasta se pedir ajuda à sua IA por assinatura ou ligar um assistente que cobra: confira o preço no site oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Sua IA por assinatura explica como ligar o painel e gasta o limite do plano. A IA local transcreve a fala e conversa pelo Ollama, sem gastar plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>A ponte, que liga o painel ao assistente, e a voz das respostas rodam no seu computador, sem gastar assinatura.</p></div>
+<div class="cu-c"><h3>🔌 Serviço externo</h3><p>O projeto não chama API paga. Se você ligar outro assistente que usa serviço externo, a cobrança é a desse serviço.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Experimentar a demonstração no navegador</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">grátis</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Pedir à sua IA que explique como ligar o painel ao seu assistente (opcional)</td><td data-l="Quem faz">🧠 sua IA</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Ligar a ponte local</td><td data-l="Quem faz">⚙️ programa</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Transformar sua fala em texto</td><td data-l="Quem faz">🧠 IA local</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo"><code>--whisper-model</code></td></tr>
+<tr><td data-l="Etapa">Ouvir as respostas em voz alta</td><td data-l="Quem faz">⚙️ programa de voz local</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo"><code>--piper-model</code></td></tr>
+<tr><td data-l="Etapa">Conversar com o Intelecto pelo Ollama</td><td data-l="Quem faz">🧠 IA local</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo"><code>--intelecto-model</code></td></tr>
+<tr><td data-l="Etapa">Ligar outro assistente (opcional)</td><td data-l="Quem faz">🔌 o assistente que você escolher</td><td data-l="O que gasta">pode cobrar por uso</td><td data-l="Onde se troca o modelo"><code>--adapter</code> escolhe o programa; o modelo se troca no próprio assistente</td></tr>
+</table></div>
+<p class="cu-n">As opções de modelo são escritas no comando que inicia <code>bridge.py</code>; sem <code>--intelecto-model</code>, o Intelecto responde com um motor simulado, sem IA.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<p class="kicker chip">O que vem no kit</p>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você falar com o seu assistente pessoal, corrigir o que o microfone entendeu e acompanhar na tela quando ele escuta, processa e responde. Para isso, você recebe tudo o que está na lista abaixo. A demonstração abre no navegador, sem conta; para conversar com o seu assistente, você precisa de Python 3.10 ou mais recente.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Painel de conversa</strong><span>reúne microfone, texto, respostas e botões de som numa página só, com a conversa da aba aberta.</span></div></li>
+<li><div><strong>Gravação e escuta contínua</strong><span>grava pedidos de até três minutos ou, na escuta contínua, encerra a gravação após uns três segundos de silêncio.</span></div></li>
+<li><div><strong>Cinco visuais animados</strong><span>mostra robô, mulher-robô, rosto 3D, onda de áudio ou núcleo, que mudam conforme o painel ouve, processa ou fala.</span></div></li>
+<li><div><strong>Ponte local</strong><span>liga o painel ao assistente no seu computador; transcreve e fala se você instalar os programas e modelos de voz.</span></div></li>
+<li><div><strong>Conexão com o Intelecto v2</strong><span>abre a conversa com o Intelecto v2, baixado à parte, em modo simulado ou com IA local, que roda no seu computador.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Exemplo de adaptador</strong><span>lê uma agenda e devolve um resumo em texto; serve de modelo para ligar outro assistente ao painel.</span></div></li>
+<li><div><strong>Agenda de exemplo</strong><span>traz dois compromissos fictícios para você trocar os horários e ver o resumo mudar.</span></div></li>
+<li><div><strong>Áudios de demonstração</strong><span>tocam um resumo fictício e uma resposta pronta, em duas vozes em português, sem instalar a ponte.</span></div></li>
+<li><div><strong>Estudo de ideias para plugins</strong><span>explica sete ideias de funções para um assistente, com um teste sugerido para cada uma, e traz um exercício prático.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="comecar"><div class="wrap"><h2>Como começar</h2>
 <ol><li>Abra a demonstração. Clique em “Ligar som” e depois em “Mostrar briefing de exemplo” para ouvir o resumo fictício.</li><li>Para testar sua voz, clique em “Gravar pergunta” e permita o microfone, se solicitado. Se aparecer “Baixar português para o microfone”, faça isso e tente gravar de novo. Fale, clique em “Parar e transcrever” e confira o texto. Se o navegador indicar que o recurso é incompatível, você pode digitar ou usar a instalação local.</li><li>Para conectar seu assistente, siga as instruções de instalação no botão Instalação técnica. Se já usa Codex ou Claude Code, você também pode baixar o projeto, abrir essa pasta na ferramenta e colar o pedido abaixo.</li></ol>
 <p>Ative “Enviar automaticamente após transcrever” para enviar a fala assim que o texto estiver pronto. Com a opção desligada, você pode revisar o texto e clicar em Enviar.</p>

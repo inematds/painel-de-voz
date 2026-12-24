@@ -12,6 +12,33 @@ El Panel de Voz es una interfaz para quienes usan o quieren crear un asistente p
 
 > Lee el README de este proyecto y averigua qué asistente uso ya. Explica cómo conectar el Panel de Voz con él y cómo probar la grabación local. Muéstrame qué piensas cambiar y espera mi aprobación antes de modificar mi sistema.
 
+## Cuánto cuesta
+
+El panel, la guía y la demostración son gratuitos. En tu computadora, la transcripción, la voz y la conversación por Ollama funcionan sin cobro por uso. Solo gastas si le pides ayuda a tu IA por suscripción o conectas un asistente que cobra: revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Tu IA por suscripción explica cómo conectar el panel y gasta el límite del plan. La IA local transcribe tu voz y conversa por Ollama, sin gastar plan.
+- **⚙️ Programa, sin IA:** El puente, que conecta el panel con el asistente, y la voz de las respuestas funcionan en tu computadora, sin gastar suscripción.
+- **🔌 Servicio externo:** El proyecto no llama a ninguna API de pago. Si conectas otro asistente que usa un servicio externo, el cobro es el de ese servicio.
+
+## Qué incluye el kit
+
+Este kit te ayuda a hablar con tu asistente personal, corregir lo que entendió el micrófono y seguir en pantalla cuándo escucha, procesa y responde. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Panel de conversación](app/index.html)**: reúne micrófono, texto, respuestas y botones de sonido en una sola página, con la conversación de la pestaña abierta.
+- **[Grabación y escucha continua](app/capture.js)**: graba pedidos de hasta tres minutos o, en la escucha continua, termina la grabación tras unos tres segundos de silencio.
+- **[Cinco visuales animados](app/hologram.js)**: muestra robot, mujer robot, rostro 3D, onda de audio o núcleo, que cambian según el panel escucha, procesa o habla.
+- **[Puente local](bridge.py)**: conecta el panel con el asistente de tu computadora; transcribe y habla si instalas los programas y modelos de voz.
+- **[Conexión con Intelecto v2](adapters/intelecto.py)**: abre la conversación con Intelecto v2, que se descarga aparte, en modo simulado o con IA local, que corre en tu computadora.
+
+**Lo que viene incluido**
+
+- **[Ejemplo de adaptador](adapters/briefing.py)**: lee una agenda y devuelve un resumen en texto; sirve de modelo para conectar otro asistente al panel.
+- **[Agenda de ejemplo](adapters/agenda-exemplo.json)**: trae dos compromisos ficticios para que cambies los horarios y veas cómo cambia el resumen.
+- **[Audios de demostración](app/briefing.mp3)**: reproducen un resumen ficticio y una respuesta lista, en dos voces en portugués, sin instalar el puente.
+- **[Estudio de ideas para plugins (en portugués)](docs/ANALISE-MARK-LVII.md)**: explica siete ideas de funciones para un asistente, con una prueba sugerida para cada una, y trae un ejercicio práctico.
+
 ---
 
 ## Instalación técnica

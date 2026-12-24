@@ -12,6 +12,33 @@ Voice Panel is an interface for people who use or want to build a personal assis
 
 > Read this project's README and find out which assistant I already use. Explain how to connect Voice Panel to it and how to test local recording. Show what you plan to change and wait for my approval before modifying my system.
 
+## How much it costs
+
+The panel, the guide, and the demo are free. On your computer, transcription, voice, and conversation through Ollama run with no usage charges. You only spend if you ask your subscription AI for help or connect an assistant that charges: check the price on the official website.
+
+- **🧠 AI:** Your subscription AI explains how to connect the panel and uses your plan's limit. The local AI transcribes your speech and handles the conversation through Ollama, with no plan used.
+- **⚙️ Software, no AI:** The bridge, which connects the panel to the assistant, and the voice for the responses run on your computer, without using your subscription.
+- **🔌 External service:** The project doesn't call any paid API. If you connect another assistant that uses an external service, any charges come from that service.
+
+## What’s in the kit
+
+This kit helps you talk to your personal assistant, correct what the microphone picked up, and follow on screen when it is listening, processing, and responding. Here’s what you get:
+
+**The main pieces**
+
+- **[Conversation panel](app/index.html)**: brings together the microphone, text, responses, and sound buttons on a single page, with the conversation from the open tab.
+- **[Recording and continuous listening](app/capture.js)**: records requests of up to three minutes or, in continuous listening, ends the recording after about three seconds of silence.
+- **[Five animated visuals](app/hologram.js)**: shows a robot, a robot woman, a 3D face, an audio wave, or a core, which change as the panel listens, processes, or speaks.
+- **[Local bridge](bridge.py)**: connects the panel to the assistant on your computer; transcribes and speaks if you install the voice programs and models.
+- **[Connection to Intelecto v2](adapters/intelecto.py)**: opens the conversation with Intelecto v2, downloaded separately, in simulated mode or with local AI, which runs on your computer.
+
+**What's included**
+
+- **[Sample adapter](adapters/briefing.py)**: reads a calendar and returns a text summary; works as a template for connecting another assistant to the panel.
+- **[Sample calendar](adapters/agenda-exemplo.json)**: includes two fictional appointments so you can change the times and watch the summary change.
+- **[Demo audio files](app/briefing.mp3)**: play a fictional summary and a ready-made response, in two Portuguese voices, without installing the bridge.
+- **[Plugin ideas study (in Portuguese)](docs/ANALISE-MARK-LVII.md)**: explains seven ideas for assistant features, with a suggested test for each one, and includes a hands-on exercise.
+
 ---
 
 ## Technical installation

@@ -100,7 +100,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 <nav><div class="wrap">
@@ -117,7 +117,8 @@
 <div class="cta"><a class="btn" href="../../app/">Open demo (in Portuguese)</a><a class="btn ghost" href="#comecar">Getting started</a></div><p class="sub" style="margin-top:14px">The public panel uses sample responses. A conversation with your assistant runs through the bridge installed on your computer.</p></div>
 <figure><img src="../assets/banner-en.jpg" alt="Voice Panel"></figure></div></header>
 <main>
-<section id="resumo" class="resumo"><div class="wrap"><h2>In short</h2><p>Voice Panel is an interface for people who use or want to build a personal assistant like Intelecto. It brings together a microphone, editable text, conversation, and a holographic core that shows the assistant&#x27;s state. In the demo, you can hear a briefing, a spoken summary with fictional data. To talk to your own assistant, install the local bridge, the program that connects the panel to the assistant on your computer. The idea came from Mark-LVII by FatihMakes.</p>
+<section id="resumo" class="resumo"><div class="wrap"><p class="kicker chip">What this kit is for</p>
+  <h2>In short</h2><p>Voice Panel is an interface for people who use or want to build a personal assistant like Intelecto. It brings together a microphone, editable text, conversation, and a holographic core that shows the assistant&#x27;s state. In the demo, you can hear a briefing, a spoken summary with fictional data. To talk to your own assistant, install the local bridge, the program that connects the panel to the assistant on your computer. The idea came from Mark-LVII by FatihMakes.</p>
 <figure style="margin:26px 0 0;border:1px solid var(--line);border-radius:16px;overflow:hidden"><img src="../assets/banner-grade-en.jpg" alt="Voice Panel · What you get" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
 <section id="explicado"><div class="wrap"><h2>What you get</h2><div class="grid g3"><div class="card"><h3>Speak and review</h3><p>Check what the microphone understood and correct names or times before sending.</p></div><div class="card"><h3>Follow the response</h3><p>The hologram changes pace while the panel records, processes, or speaks. The conversation keeps the responses from the open tab.</p></div><div class="card"><h3>Connect your assistant</h3><p>Use Intelecto v2 or connect another agent through a bridge. The panel works with whichever engine you choose and adapt.</p></div></div></div></section>
@@ -127,6 +128,55 @@
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
 <!-- VIDEOS:FIM -->
 <section id="como"><div class="wrap"><h2>How it works</h2><p class="sub">Imagine an intercom with a screen. The microphone receives your question, the screen shows what was said, and a bridge forwards your request to the assistant installed on your computer. On the public page, you can see the panel and hear a sample briefing.</p></div></section>
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker chip">How much it costs</p>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The panel, the guide, and the demo are free. On your computer, transcription, voice, and conversation through Ollama run with no usage charges. You only spend if you ask your subscription AI for help or connect an assistant that charges: check the price on the official website.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Your subscription AI explains how to connect the panel and uses your plan's limit. The local AI transcribes your speech and handles the conversation through Ollama, with no plan used.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>The bridge, which connects the panel to the assistant, and the voice for the responses run on your computer, without using your subscription.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>The project doesn't call any paid API. If you connect another assistant that uses an external service, any charges come from that service.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Try the demo in your browser</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">free</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Ask your AI to explain how to connect the panel to your assistant (optional)</td><td data-l="Who does it">🧠 your AI</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in your open session</td></tr>
+<tr><td data-l="Step">Start the local bridge</td><td data-l="Who does it">⚙️ software</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Turn your speech into text</td><td data-l="Who does it">🧠 local AI</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model"><code>--whisper-model</code></td></tr>
+<tr><td data-l="Step">Hear the responses out loud</td><td data-l="Who does it">⚙️ local voice software</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model"><code>--piper-model</code></td></tr>
+<tr><td data-l="Step">Talk to Intelecto through Ollama</td><td data-l="Who does it">🧠 local AI</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model"><code>--intelecto-model</code></td></tr>
+<tr><td data-l="Step">Connect another assistant (optional)</td><td data-l="Who does it">🔌 the assistant you choose</td><td data-l="What it uses">may charge per use</td><td data-l="Where to change the model"><code>--adapter</code> picks the program; you change the model in the assistant itself</td></tr>
+</table></div>
+<p class="cu-n">The model options go in the command that starts <code>bridge.py</code>; without <code>--intelecto-model</code>, Intelecto responds with a simulated engine, no AI.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<p class="kicker chip">What’s in the kit</p>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you talk to your personal assistant, correct what the microphone picked up, and follow on screen when it is listening, processing, and responding. You get everything in the list below. The demo opens in your browser, no account needed; to talk to your own assistant, you need Python 3.10 or later.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>Conversation panel</strong><span>brings together the microphone, text, responses, and sound buttons on a single page, with the conversation from the open tab.</span></div></li>
+<li><div><strong>Recording and continuous listening</strong><span>records requests of up to three minutes or, in continuous listening, ends the recording after about three seconds of silence.</span></div></li>
+<li><div><strong>Five animated visuals</strong><span>shows a robot, a robot woman, a 3D face, an audio wave, or a core, which change as the panel listens, processes, or speaks.</span></div></li>
+<li><div><strong>Local bridge</strong><span>connects the panel to the assistant on your computer; transcribes and speaks if you install the voice programs and models.</span></div></li>
+<li><div><strong>Connection to Intelecto v2</strong><span>opens the conversation with Intelecto v2, downloaded separately, in simulated mode or with local AI, which runs on your computer.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What's included</h3>
+<ul class="lista sim">
+<li><div><strong>Sample adapter</strong><span>reads a calendar and returns a text summary; works as a template for connecting another assistant to the panel.</span></div></li>
+<li><div><strong>Sample calendar</strong><span>includes two fictional appointments so you can change the times and watch the summary change.</span></div></li>
+<li><div><strong>Demo audio files</strong><span>play a fictional summary and a ready-made response, in two Portuguese voices, without installing the bridge.</span></div></li>
+<li><div><strong>Plugin ideas study (in Portuguese)</strong><span>explains seven ideas for assistant features, with a suggested test for each one, and includes a hands-on exercise.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="comecar"><div class="wrap"><h2>Getting started</h2>
 <ol><li>Open the demo. Click “Ligar som” and then “Mostrar briefing de exemplo” to hear the fictional summary.</li><li>To test your voice, click “Gravar pergunta” and allow microphone access if prompted. If “Baixar português para o microfone” appears, do that and try recording again. Speak, click “Parar e transcrever,” and review the text. If the browser says the feature is incompatible, you can type or use the local installation.</li><li>To connect your assistant, follow the installation instructions from the Instalação técnica button. If you already use Codex or Claude Code, you can also download the project, open that folder in the tool, and paste the request below.</li></ol>
 <p>Enable “Enviar automaticamente após transcrever” to send the speech as soon as the text is ready. With this option off, you can review the text and click “Enviar”.</p>

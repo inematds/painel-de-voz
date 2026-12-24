@@ -12,6 +12,33 @@ O Painel de Voz é uma interface para quem usa ou quer montar um assistente pess
 
 > Leia o README deste projeto e descubra qual assistente eu já uso. Explique como ligar o Painel de Voz a ele e como testar a gravação local. Mostre o que pretende alterar e aguarde minha aprovação antes de mexer no meu sistema.
 
+## Quanto custa
+
+O painel, o guia e a demonstração são gratuitos. No seu computador, a transcrição, a voz e a conversa pelo Ollama rodam sem cobrança por uso. Você só gasta se pedir ajuda à sua IA por assinatura ou ligar um assistente que cobra: confira o preço no site oficial.
+
+- **🧠 IA:** Sua IA por assinatura explica como ligar o painel e gasta o limite do plano. A IA local transcreve a fala e conversa pelo Ollama, sem gastar plano.
+- **⚙️ Programa, sem IA:** A ponte, que liga o painel ao assistente, e a voz das respostas rodam no seu computador, sem gastar assinatura.
+- **🔌 Serviço externo:** O projeto não chama API paga. Se você ligar outro assistente que usa serviço externo, a cobrança é a desse serviço.
+
+## O que vem no kit
+
+Este kit serve para você falar com o seu assistente pessoal, corrigir o que o microfone entendeu e acompanhar na tela quando ele escuta, processa e responde. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Painel de conversa](app/index.html)**: reúne microfone, texto, respostas e botões de som numa página só, com a conversa da aba aberta.
+- **[Gravação e escuta contínua](app/capture.js)**: grava pedidos de até três minutos ou, na escuta contínua, encerra a gravação após uns três segundos de silêncio.
+- **[Cinco visuais animados](app/hologram.js)**: mostra robô, mulher-robô, rosto 3D, onda de áudio ou núcleo, que mudam conforme o painel ouve, processa ou fala.
+- **[Ponte local](bridge.py)**: liga o painel ao assistente no seu computador; transcreve e fala se você instalar os programas e modelos de voz.
+- **[Conexão com o Intelecto v2](adapters/intelecto.py)**: abre a conversa com o Intelecto v2, baixado à parte, em modo simulado ou com IA local, que roda no seu computador.
+
+**O que vem junto**
+
+- **[Exemplo de adaptador](adapters/briefing.py)**: lê uma agenda e devolve um resumo em texto; serve de modelo para ligar outro assistente ao painel.
+- **[Agenda de exemplo](adapters/agenda-exemplo.json)**: traz dois compromissos fictícios para você trocar os horários e ver o resumo mudar.
+- **[Áudios de demonstração](app/briefing.mp3)**: tocam um resumo fictício e uma resposta pronta, em duas vozes em português, sem instalar a ponte.
+- **[Estudo de ideias para plugins](docs/ANALISE-MARK-LVII.md)**: explica sete ideias de funções para um assistente, com um teste sugerido para cada uma, e traz um exercício prático.
+
 ---
 
 ## Instalação técnica
